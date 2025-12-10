@@ -1,0 +1,11 @@
+# Folder Virtual Environment (Penyebab Spam Utama)
+venv/
+env/
+.env
+__pycache__/
+*.pyc
+
+# Folder System
+.DS_Store
+.vscode/
+.idea/
